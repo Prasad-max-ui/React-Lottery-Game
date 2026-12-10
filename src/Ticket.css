@@ -1,0 +1,14 @@
+
+.ticket {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+
+    padding: 22px 12px;
+    margin: 20px 0;
+
+    background: #f8f7fa;
+    border: 1px solid #eeedf1;
+    border-radius: 10px;
+}
